@@ -3,6 +3,15 @@
     <channel>
         <title>PixelAir Studio</title>
         <item>
+            <title>0.1.4</title>
+            <pubDate>Wed, 02 Dec 2026 20:51:15 -0800</pubDate>
+            <sparkle:version>0.1.4</sparkle:version>
+            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/colorandlight/pixelair-studio-releases/releases/download/v0.1.4/PixelAir-Studio-0.1.4.dmg" length="24779290" type="application/octet-stream" sparkle:edSignature="nd+zi6DSQsn8y45oBtkjzVZcBQsSWQdxI0xBZDImKNKMXND9+2WJTeImxzwTAxzaGC385HwL3VGXtcVy/gPcDQ=="/>
+        </item>
+        <item>
             <title>0.1.3</title>
             <pubDate>Thu, 12 Nov 2026 11:24:51 -0800</pubDate>
             <sparkle:version>0.1.3</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/colorandlight/pixelair-studio-releases/releases/download/v0.1.2/PixelAir-Studio-0.1.2.dmg" length="25005012" type="application/octet-stream" sparkle:edSignature="BzN/IR+2lJRAikpZvH90it1GHEftU22rgwUBz3+f/guM+MKM/b/yTp0Yb5ABtN2t8ozT0/s1WY0MCED8DSmlCQ=="/>
-        </item>
-        <item>
-            <title>0.1.1</title>
-            <pubDate>Wed, 11 Nov 2026 17:02:21 -0800</pubDate>
-            <sparkle:version>0.1.1</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/colorandlight/pixelair-studio-releases/releases/download/v0.1.1/PixelAir-Studio-0.1.1.dmg" length="25001809" type="application/octet-stream" sparkle:edSignature="2Bihtn6JcSzSsIdmTY1U+NfbeLp6TQ1GqcMmfO6cx974l582cj3Un9ggnuYuxaMC5QJVaMc1mBw6kHFWScEiBg=="/>
         </item>
     </channel>
 </rss>
